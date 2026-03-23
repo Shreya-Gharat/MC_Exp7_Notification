@@ -32,10 +32,6 @@ Broadcast Receiver
 
 Notification Manager
 
-📂 GitHub Repository
-
-🔗 https://github.com/Kesar13-git/EXP_07_Notification
-
 📊 Output
 
 Application successfully detects incoming messages
